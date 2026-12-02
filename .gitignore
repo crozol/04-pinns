@@ -11,7 +11,10 @@ env/
 dist/
 build/
 checkpoints/
-results/
+results/*
+# the authors' code over 20 seeds (scripts/authors_tf1.py): per-seed JSON and the summary are tracked
+!results/authors_tf1/
+!results/authors_tf1.json
 *.pt
 *.pth
 *.log
